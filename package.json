@@ -9,6 +9,7 @@
     "lint": "next lint"
   },
   "dependencies": {
+    "@next/third-parties": "^16.5.0",
     "@types/w3c-web-serial": "^1.0.8",
     "driver.js": "^1.8.0",
     "esptool-js": "^0.5.7",
